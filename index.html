@@ -2,177 +2,169 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="AVOA — The home for dancers. Log your classes, track progress, set goals, and grow through challenges and community. Explore what's coming in AVOA V2.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090410">
+  <meta name="description" content="AVOA is the home for dancers. Log your classes, track your progress, set goals, take on challenges, and connect with the dance community.">
+  <meta property="og:title" content="AVOA — Your dance life. Documented.">
+  <meta property="og:description" content="Track your training, celebrate your progress, and connect through dance.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://joinavoa.com/">
+  <meta property="og:image" content="https://joinavoa.com/assets/logo/avoa_app_icon.png">
   <title>AVOA — The Home for Dancers</title>
+  <link rel="canonical" href="https://joinavoa.com/">
   <link rel="icon" type="image/png" href="assets/logo/avoa_app_icon.png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" href="assets/graphics/hero-motion.webp" as="image">
+  <link rel="stylesheet" href="homepage.css">
+  <script src="homepage.js" defer></script>
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
   <header class="site-header">
-    <div class="container nav">
-      <a href="#" class="brand">
-        <img src="assets/logo/avoa_logo_white.png" alt="AVOA" class="nav-logo">
-      </a>
-      <nav class="nav-links">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="AVOA home"><img src="assets/avoa_logo_cropped.png" alt="AVOA" width="82" height="50"></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span><span></span></button>
+      <nav class="nav-links" aria-label="Main navigation" id="site-nav">
         <a href="#features">Features</a>
-        <a href="#roadmap">Roadmap</a>
-        <a href="#download">Download</a>
+        <a href="#community">Community</a>
+        <a href="#roadmap">Our vision</a>
+        <a href="#faq">FAQ</a>
+        <a href="support.html">Support</a>
       </nav>
+      <a class="pill nav-download" href="#download">Get AVOA <span aria-hidden="true">↗</span></a>
     </div>
   </header>
-  <main>
-    <!-- HERO -->
-    <section class="hero">
-      <div class="hero-glow"></div>
-      <div class="container hero-layout">
-        <div class="hero-copy-block">
-          <p class="eyebrow">BUILT FOR DANCERS</p>
-          <h1>Your dance journey, <span>all in one place.</span></h1>
-          <p class="hero-copy">Log your classes, set goals, track your progress, and build a record of your journey — with a platform designed to grow with you.</p>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">Your dance life.<br><span class="gradient-text">Documented.</span></h1>
+          <p>Track your training, see your progress, and connect with a community built for dancers.</p>
           <div class="hero-actions">
-            <a href="https://apps.apple.com/us/app/cyfr-made-for-dancers/id6816141009" class="button button-primary" target="_blank" rel="noopener noreferrer">DOWNLOAD ON THE APP STORE</a>
-            <a href="#roadmap" class="button button-secondary">SEE THE ROADMAP</a>
+            <a class="store-button" href="https://apps.apple.com/us/app/cyfr-made-for-dancers/id6816141009" target="_blank" rel="noopener noreferrer"><span class="store-mark" aria-hidden="true">↓</span><span><small>Download on the</small><strong>App Store</strong></span><span class="store-arrow" aria-hidden="true">↗</span></a>
+            <span class="availability">Available on<br>iPhone &amp; iPad.</span>
           </div>
-          <p class="hero-availability">Available now on iPhone &amp; iPad · AVOA V2 coming soon · Android planned</p>
-          <p class="hero-tagline">the home for dancers</p>
         </div>
-        <div class="hero-phones">
-          <img src="assets/screenshots/avoa-progress.jpg" alt="Preview of AVOA V2 progress tracking" class="hero-phone hero-phone-left">
-          <img src="assets/screenshots/avoa-home.jpg" alt="Preview of the AVOA V2 home screen" class="hero-phone hero-phone-main">
-          <img src="assets/screenshots/avoa-profile.jpg" alt="Preview of an AVOA V2 dancer profile" class="hero-phone hero-phone-right">
+        <div class="hero-devices" aria-label="AVOA training and progress app previews">
+          <div class="device hero-device-main"><img src="assets/screenshots/avoa-home.jpg" alt="AVOA home screen with weekly training, class log and challenges" width="1206" height="2455" fetchpriority="high"></div>
+          <div class="device hero-device-back"><img src="assets/screenshots/avoa-progress.jpg" alt="AVOA training progress dashboard" width="1206" height="2458" fetchpriority="high"></div>
         </div>
       </div>
     </section>
-    <!-- FEATURES -->
-    <section id="features" class="section">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">EXPLORE AVOA V2 · COMING SOON</p>
-          <h2>Make every move count.</h2>
-          <p>A look at the next version of AVOA: more ways to track your training, celebrate progress, and connect through dance.</p>
+
+    <section class="facts" aria-label="AVOA at a glance">
+      <div class="wrap facts-grid">
+        <div class="fact"><strong class="gradient-text" data-count="175">175</strong><span>Countries &amp; regions</span></div>
+        <div class="fact"><strong>Free</strong><span>To download</span></div>
+        <div class="fact"><strong>iPhone &amp; iPad</strong><span>Available on the App Store</span></div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-label="Track, grow, connect — made for dancers">
+      <div class="marquee-window">
+        <div class="marquee-track" aria-hidden="true">
+          <div class="marquee-group"><span>TRACK.</span><i>✦</i><span>GROW.</span><i>✦</i><span>CONNECT.</span><i>✦</i><span>MADE FOR DANCERS.</span><i>✦</i><span>YOUR DANCE LIFE, DOCUMENTED.</span><i>✦</i></div>
+          <div class="marquee-group"><span>TRACK.</span><i>✦</i><span>GROW.</span><i>✦</i><span>CONNECT.</span><i>✦</i><span>MADE FOR DANCERS.</span><i>✦</i><span>YOUR DANCE LIFE, DOCUMENTED.</span><i>✦</i></div>
         </div>
-        <div class="feature-showcase">
-          <article class="feature-row">
-            <div class="feature-copy">
-              <span class="feature-number">01</span>
-              <h3>Track Your Dance Journey</h3>
-              <p>Log classes and training sessions, keep your dance history organized, and see your weekly training at a glance.</p>
-            </div>
-            <div class="feature-screen">
-              <img src="assets/screenshots/avoa-home.jpg" alt="AVOA V2 home dashboard with weekly training and class history">
-            </div>
-          </article>
-          <article class="feature-row feature-row-reverse">
-            <div class="feature-copy">
-              <span class="feature-number">02</span>
-              <h3>See Your Progress</h3>
-              <p>Review training hours, classes, activity by month, dance-style breakdowns, and goals as your journey grows.</p>
-            </div>
-            <div class="feature-screen">
-              <img src="assets/screenshots/avoa-progress.jpg" alt="AVOA V2 progress dashboard with training metrics and calendar">
-            </div>
-          </article>
-          <article class="feature-row">
-            <div class="feature-copy">
-              <span class="feature-number">03</span>
-              <h3>Take On Challenges</h3>
-              <p>Set your sights on consistency, training time, and new dance styles with focused challenges that keep you moving.</p>
-            </div>
-            <div class="feature-screen">
-              <img src="assets/screenshots/avoa-challenges.jpg" alt="AVOA V2 active and available dance challenges">
-            </div>
-          </article>
-          <article class="feature-row feature-row-reverse">
-            <div class="feature-copy">
-              <span class="feature-number">04</span>
-              <h3>Make It Personal</h3>
-              <p>Build your dancer profile and keep track of your styles, personal records, and achievements in one place.</p>
-            </div>
-            <div class="feature-screen">
-              <img src="assets/screenshots/avoa-profile.jpg" alt="AVOA V2 dancer profile with styles, records, and achievements">
-            </div>
-          </article>
-          <article class="feature-row">
-            <div class="feature-copy">
-              <span class="feature-number">05</span>
-              <h3>Connect With Dancers</h3>
-              <p>Discover people, follow fellow dancers, and see their shared activity in your feed.</p>
-            </div>
-            <div class="feature-screen">
-              <img src="assets/screenshots/avoa-feed.jpg" alt="AVOA V2 social feed and discover people feature">
-            </div>
-          </article>
+      </div>
+      <button class="marquee-toggle" type="button" aria-label="Pause scrolling banner" aria-pressed="false"><span aria-hidden="true">Ⅱ</span></button>
+    </div>
+
+    <section class="section features" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-intro reveal">
+          <h2 id="features-title">Make every <span class="gradient-text">move</span> count.</h2>
+          <p>From your first class to your next milestone, AVOA gives your dance journey a place to live.</p>
+        </div>
+        <div class="feature-grid reveal">
+          <button type="button" class="feature-card" data-feature="track" aria-haspopup="dialog">
+            <span class="feature-copy"><span class="feature-title">Track your<br>training.</span><span class="feature-description">Log your classes, practice sessions, notes, and training videos in one place.</span><span class="feature-link">Explore <span aria-hidden="true">↗</span></span></span>
+            <span class="device card-device"><img src="assets/screenshots/avoa-home.jpg" alt="" width="1206" height="2455" loading="lazy"></span>
+          </button>
+          <button type="button" class="feature-card progress-card" data-feature="progress" aria-haspopup="dialog">
+            <span class="feature-copy"><span class="feature-title">See your<br>progress.</span><span class="feature-description">Turn your training into insights with time, trends, styles, and goals.</span><span class="feature-link">Explore <span aria-hidden="true">↗</span></span></span>
+            <span class="device card-device"><img src="assets/screenshots/avoa-progress.jpg" alt="" width="1206" height="2458" loading="lazy"></span>
+          </button>
+          <button type="button" class="feature-card challenge-card" data-feature="challenges" aria-haspopup="dialog">
+            <span class="feature-copy"><span class="feature-title">Stay<br>consistent.</span><span class="feature-description">Keep moving with challenges, goals, achievements, streaks, and reminders.</span><span class="feature-link">Explore <span aria-hidden="true">↗</span></span></span>
+            <span class="device card-device"><img src="assets/screenshots/avoa-challenges.jpg" alt="" width="1206" height="2480" loading="lazy"></span>
+          </button>
+          <button type="button" class="feature-card profile-card" data-feature="profile" aria-haspopup="dialog">
+            <span class="feature-copy"><span class="feature-title">Make it personal.</span><span class="feature-description">Show your style, track your journey, and bring your dance identity to life with your own dancer profile.</span><span class="feature-link">Explore <span aria-hidden="true">↗</span></span></span>
+            <span class="device card-device"><img src="assets/screenshots/avoa-profile.jpg" alt="" width="1206" height="2487" loading="lazy"></span>
+          </button>
         </div>
       </div>
     </section>
-    <!-- ROADMAP -->
-    <section id="roadmap" class="section roadmap-section">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">THE ROADMAP</p>
-          <h2>Where AVOA is going.</h2>
-          <p>Starting with your personal dance journey and growing into a global home for dancers.</p>
+
+    <section class="community" id="community" aria-labelledby="community-title">
+      <div class="community-art" aria-hidden="true"></div>
+      <div class="wrap community-grid">
+        <div class="community-copy reveal">
+          <h2 id="community-title">Better when we<br>dance <span class="gradient-text">together.</span></h2>
+          <p>Discover dancers, share your journey, host sessions, and stay connected.</p>
+          <div class="community-links" aria-label="Explore community features">
+            <button type="button" data-feature="community" aria-haspopup="dialog">Share &amp; discover <span aria-hidden="true">↗</span></button>
+            <button type="button" data-feature="sessions" aria-haspopup="dialog">Dance sessions <span aria-hidden="true">↗</span></button>
+            <button type="button" data-feature="notifications" aria-haspopup="dialog">Notifications <span aria-hidden="true">↗</span></button>
+          </div>
         </div>
-        <div class="roadmap-grid">
-          <article class="roadmap-card">
-            <span class="roadmap-version">VERSION 1 · AVAILABLE NOW</span>
-            <h3>Where It Started</h3>
-            <p>The foundation of AVOA: logging classes, tracking progress, setting goals, and building your personal dance history.</p>
-          </article>
-          <article class="roadmap-card">
-            <span class="roadmap-version">VERSION 2 · COMING SOON</span>
-            <h3>The Next Chapter</h3>
-            <p>A more personalized dance experience with challenges, achievements, profiles, and ways to connect with other dancers.</p>
-          </article>
-          <article class="roadmap-card">
-            <span class="roadmap-version">VERSION 3 · PLANNED</span>
-            <h3>Connect Through Dance</h3>
-            <p>Our vision for helping dancers discover new opportunities and connect with the dance community.</p>
-          </article>
-          <article class="roadmap-card">
-            <span class="roadmap-version">VERSION 4 · PLANNED</span>
-            <h3>A Global Home for Dancers</h3>
-            <p>Building a worldwide platform that brings dancers, studios, and communities together.</p>
-          </article>
+        <div class="community-device-wrap reveal">
+          <div class="device community-device"><img src="assets/screenshots/avoa-feed.jpg" alt="AVOA social feed and discover people feature" width="1206" height="2486" loading="lazy"></div>
         </div>
       </div>
     </section>
-    <!-- DOWNLOAD -->
-    <section id="download" class="section early-access-section">
-      <div class="container early-access">
-        <div class="early-access-copy">
-          <p class="eyebrow">AVOA IS HERE</p>
-          <h2>Your dance journey starts now.</h2>
-          <p>AVOA's current version is available on the App Store. Download today to log your classes, track your progress, and keep your dance journey in one place. AVOA V2 is coming soon.</p>
-          <p>Available now on iPhone &amp; iPad. Android planned for the future.</p>
+
+    <section class="vision section" id="roadmap" aria-labelledby="vision-title">
+      <div class="vision-wave vision-wave-one" aria-hidden="true"></div><div class="vision-wave vision-wave-two" aria-hidden="true"></div>
+      <div class="wrap vision-content reveal">
+        <h2 id="vision-title">A global home for <span class="gradient-text">dancers.</span></h2>
+        <p>Our vision is a connected, creative, and supportive space where dancers everywhere can train, grow, and belong.</p>
+        <div class="vision-points">
+          <article><h3>More ways to grow</h3><p>Keep building richer tools to document, understand and celebrate your training.</p></article>
+          <article><h3>Discover opportunities</h3><p>Help dancers connect through new experiences and the wider dance community.</p></article>
+          <article><h3>Bring dance together</h3><p>Build a worldwide platform for dancers, studios, and communities.</p></article>
         </div>
-        <div class="signup-card">
-          <h3>READY TO GET STARTED?</h3>
-          <p>Get started with the current version of AVOA for free, and stay tuned for V2.</p>
-          <a href="https://apps.apple.com/us/app/cyfr-made-for-dancers/id6816141009" class="button button-primary" target="_blank" rel="noopener noreferrer">DOWNLOAD ON THE APP STORE</a>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-grid reveal">
+        <div><h2 id="faq-title">Good to know.</h2><p>Have another question? <a href="support.html">Get in touch.</a></p></div>
+        <div class="faq-list">
+          <details><summary>What is AVOA?</summary><p>AVOA is a dance training and community app. It helps you log classes, keep track of your development, set goals, take on challenges, build your dancer profile and connect with others.</p></details>
+          <details><summary>Where can I download AVOA?</summary><p>AVOA is available on the App Store for iPhone and iPad. Android is planned for the future.</p></details>
+          <details><summary>Do I have to share my dance journey publicly?</summary><p>No. You can keep training entries private and choose which eligible entries you want to share. Learn more in our <a href="privacy.html">Privacy Policy</a>.</p></details>
+          <details><summary>How can I get help or share feedback?</summary><p>Visit our <a href="support.html">support page</a> for account questions, bug reports, feedback and privacy requests.</p></details>
         </div>
+      </div>
+    </section>
+
+    <section class="download" id="download" aria-labelledby="download-title">
+      <div class="download-text wrap reveal">
+        <h2 id="download-title">Your journey starts now.</h2>
+        <p>Download AVOA and make every move count.</p>
+        <a class="store-button" href="https://apps.apple.com/us/app/cyfr-made-for-dancers/id6816141009" target="_blank" rel="noopener noreferrer"><span class="store-mark" aria-hidden="true">↓</span><span><small>Download on the</small><strong>App Store</strong></span><span class="store-arrow" aria-hidden="true">↗</span></a>
       </div>
     </section>
   </main>
+
   <footer class="site-footer">
-    <div class="container footer-content">
-      <div>
-        <div class="footer-brand">AVOA</div>
-        <p>the home for dancers</p>
-      </div>
-      <div class="footer-links">
-        <a href="https://www.instagram.com/avoa.app/" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="https://www.facebook.com/profile.php?id=61595908244350" target="_blank" rel="noopener noreferrer">Facebook</a>
-        <a href="https://www.tiktok.com/@avoa.app" target="_blank" rel="noopener noreferrer">TikTok</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-        <a href="community-guidelines.html">Community Guidelines</a>
-        <a href="support.html">Support</a>
-        <a href="copyright.html">Copyright</a>
-      </div>
-      <p class="copyright">© 2026 AVOA. All rights reserved.</p>
+    <div class="wrap footer-top">
+      <div class="footer-brand-block"><a href="#top" aria-label="AVOA home"><img src="assets/avoa_logo_cropped.png" alt="AVOA" width="86" height="52"></a><p>The home for dancers.</p></div>
+      <nav class="footer-social" aria-label="Social media"><a href="https://www.instagram.com/avoa.app/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.facebook.com/profile.php?id=61595908244350" target="_blank" rel="noopener noreferrer">Facebook ↗</a><a href="https://www.tiktok.com/@avoa.app" target="_blank" rel="noopener noreferrer">TikTok ↗</a></nav>
+      <nav class="footer-legal" aria-label="Legal and support"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="community-guidelines.html">Community Guidelines</a><a href="support.html">Support</a><a href="copyright.html">Copyright</a></nav>
     </div>
+    <div class="wrap footer-bottom"><p>© 2026 AVOA. All rights reserved.</p><a href="#top">Back to top ↑</a></div>
   </footer>
+
+  <dialog class="feature-dialog" id="feature-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-body">
+      <button class="dialog-close" type="button" aria-label="Close feature details">×</button>
+      <div class="dialog-copy"><div class="dialog-kicker" id="dialog-kicker"></div><h2 id="dialog-title"></h2><p id="dialog-description"></p><ul id="dialog-points"></ul><div class="dialog-controls"><button type="button" id="dialog-prev" aria-label="Previous feature">←</button><span id="dialog-position" aria-live="polite"></span><button type="button" id="dialog-next" aria-label="Next feature">→</button></div></div>
+      <div class="dialog-visual"><div class="device dialog-device"><img id="dialog-image" alt=""></div><div class="dialog-text-art" hidden aria-hidden="true"><span class="gradient-text">AVOA.</span><p>Track. Grow. Connect.</p></div></div>
+    </div>
+  </dialog>
 </body>
 </html>

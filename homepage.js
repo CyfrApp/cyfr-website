@@ -42,6 +42,7 @@
 
   const marquee = document.querySelector(".marquee");
   const marqueeToggle = document.querySelector(".marquee-toggle");
+  if (!marquee || !marqueeToggle) return; // Secondary pages share navigation and scroll progress only.
   marqueeToggle.addEventListener("click", () => {
     const paused = marquee.classList.toggle("is-paused");
     marqueeToggle.setAttribute("aria-pressed", String(paused));

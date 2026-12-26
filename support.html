@@ -6,24 +6,40 @@
   <meta name="description" content="AVOA Support — Get help with your account, dance tracking, challenges, community features, and privacy requests.">
   <title>Support — AVOA</title>
   <link rel="icon" type="image/png" href="assets/logo/avoa_app_icon.png">
-  <link rel="stylesheet" href="styles.css">
+  <meta name="theme-color" content="#090410">
+  <link rel="stylesheet" href="homepage.css">
+  <link rel="stylesheet" href="subpages.css">
+  <script src="homepage.js" defer></script>
 </head>
-<body>
-<header class="site-header">
-  <div class="container nav">
-    <a href="index.html" class="brand">
-      <img src="assets/logo/avoa_logo_white.png" alt="AVOA" class="nav-logo">
-    </a>
-    <nav class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="privacy.html">Privacy</a>
-    </nav>
-  </div>
-</header>
-<main class="legal-page">
-  <div class="container legal-content support-content">
-    <p class="eyebrow">AVOA SUPPORT</p>
-    <h1>How can we help?</h1>
+<body id="top" class="subpage">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="AVOA home"><img src="assets/avoa_logo_cropped.png" alt="AVOA" width="82" height="50"></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span><span></span></button>
+      <nav class="nav-links" aria-label="Main navigation" id="site-nav">
+        <a href="index.html#features">Features</a>
+        <a href="index.html#community">Community</a>
+        <a href="index.html#roadmap">Our vision</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="support.html" aria-current="page">Support</a>
+      </nav>
+      <a class="pill nav-download" href="https://apps.apple.com/us/app/cyfr-made-for-dancers/id6816141009" target="_blank" rel="noopener noreferrer">Get AVOA <span aria-hidden="true">↗︎</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="document-hero">
+      <div class="wrap">
+        <a href="index.html" class="document-back">← Back to home</a>
+        <h1>How can we help?</h1>
+      </div>
+    </section>
+    <div class="wrap document-layout">
+      <aside class="document-sidebar"><nav class="document-navigation" aria-label="Help and policies"><h2>Help &amp; policies</h2><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="community-guidelines.html">Community Guidelines</a><a href="copyright.html">Copyright Policy</a><a href="support.html" aria-current="page">Support</a></nav></aside>
+      <article class="document-content">
+
+
     <p class="support-intro">
       Have a question, found a bug, or want to share feedback? We'd love to
       hear from you.
@@ -70,26 +86,16 @@
         <a href="https://joinavoa.com">joinavoa.com</a>
       </p>
     </div>
-  </div>
-</main>
-<footer class="site-footer">
-  <div class="container footer-content">
-    <div>
-      <div class="footer-brand">AVOA</div>
-      <p>the home for dancers</p>
+      </article>
     </div>
-    <div class="footer-links">
-        <a href="https://www.instagram.com/avoa.app/" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="https://www.facebook.com/profile.php?id=61595908244350" target="_blank" rel="noopener noreferrer">Facebook</a>
-        <a href="https://www.tiktok.com/@avoa.app" target="_blank" rel="noopener noreferrer">TikTok</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-        <a href="community-guidelines.html">Community Guidelines</a>
-        <a href="support.html">Support</a>
-        <a href="copyright.html">Copyright</a>
-      </div>
-    <p class="copyright">© 2026 AVOA. All rights reserved.</p>
-  </div>
-</footer>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-top">
+      <div class="footer-brand-block"><a href="index.html" aria-label="AVOA home"><img src="assets/avoa_logo_cropped.png" alt="AVOA" width="86" height="52"></a><p>The home for dancers.</p></div>
+      <nav class="footer-social" aria-label="Social media"><a href="https://www.instagram.com/avoa.app/" target="_blank" rel="noopener noreferrer">Instagram ↗︎</a><a href="https://www.facebook.com/profile.php?id=61595908244350" target="_blank" rel="noopener noreferrer">Facebook ↗︎</a><a href="https://www.tiktok.com/@avoa.app" target="_blank" rel="noopener noreferrer">TikTok ↗︎</a></nav>
+      <nav class="footer-legal" aria-label="Legal and support"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="community-guidelines.html">Community Guidelines</a><a href="support.html" aria-current="page">Support</a><a href="copyright.html">Copyright</a></nav>
+    </div>
+    <div class="wrap footer-bottom"><p>© 2026 AVOA. All rights reserved.</p><a href="#top">Back to top ↑</a></div>
+  </footer>
 </body>
 </html>

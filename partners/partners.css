@@ -133,3 +133,59 @@
     padding-bottom: 48px;
   }
 }
+
+
+/* Partner resource downloads */
+
+.partner-resource-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.partner-resource-grid .asset-card {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0;
+}
+
+.partner-resource-grid .partner-actions {
+  margin-top: auto;
+  gap: 10px;
+}
+
+.partner-resource-grid .partner-button {
+  padding: 11px 15px;
+  font-size: 14px;
+}
+
+.partner-resource-grid .asset-preview {
+  text-decoration: none;
+  overflow: hidden;
+  transition: background .2s ease;
+}
+
+.partner-resource-grid .asset-preview:hover {
+  background: #241435;
+}
+
+.promo-preview {
+  height: 360px;
+  padding: 12px;
+}
+
+.promo-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+@media (max-width: 900px) {
+  .partner-resource-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 660px) {
+  .partner-resource-grid {
+    grid-template-columns: 1fr;
+  }
+}

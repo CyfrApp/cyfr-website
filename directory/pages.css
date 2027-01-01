@@ -1,0 +1,14 @@
+/* Static directory pages share AVOA's existing color and typography system. */
+.dd-page-content { padding-block: 24px 72px; }
+.dd-page-layout { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 22px; align-items: start; }
+.dd-page-panel { padding: 24px; margin-bottom: 16px; border: 1px solid #a271bc48; border-radius: 16px; background: #171023; min-width: 0; }
+.dd-page-panel h2 { color: #fff; font-size: 20px; margin-bottom: 12px; }
+.dd-page-panel p { color: #dbcce8; line-height: 1.7; }
+.dd-page-panel a, .dd-page-content > p > a { color: #f1c5fc; }
+.dd-page-links { display: grid; gap: 10px; }
+.dd-page-links a { display: block; overflow-wrap: anywhere; padding: 12px 14px; border: 1px solid #a271bc55; border-radius: 10px; background: #251638; text-decoration: none; }
+.dd-browse-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; list-style: none; margin: 0; padding: 0; }
+.dd-browse-list a { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 18px; border: 1px solid #a271bc48; border-radius: 14px; background: #171023; color: #fff; text-decoration: none; overflow-wrap: anywhere; }
+.dd-browse-list a span { color: #d5c6e2; font-size: 14px; line-height: 1.5; }
+.dd-browse-list a:hover, .dd-browse-list a:focus-visible, .dd-page-links a:hover, .dd-page-links a:focus-visible { border-color: #e19cf5; }
+@media (max-width: 720px) { .dd-page-layout, .dd-browse-list { grid-template-columns: 1fr; } .dd-page-panel { padding: 18px; } }
